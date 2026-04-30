@@ -1,0 +1,3 @@
+<?php require __DIR__ . '/../layouts/header.php'; ?>
+<div class="row justify-content-center"><div class="col-md-5"><div class="card shadow-sm border-0 rounded-4"><div class="card-body p-4"><h3 class="fw-bold mb-3">Login</h3><form method="post"><div class="mb-3"><label>Email</label><input class="form-control" type="email" name="email" required></div><div class="mb-3"><label>Password</label><input class="form-control" type="password" name="password" required></div><button class="btn btn-primary w-100">Login</button></form><p class="mt-3 small">Demo Admin: <b>admin@studyhive.com</b> / <b>password</b></p></div></div></div></div>
+<?php require __DIR__ . '/../layouts/footer.php'; ?>
