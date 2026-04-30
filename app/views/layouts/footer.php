@@ -1,0 +1,1 @@
+</main><footer class="text-center py-4 border-top mt-5 text-muted">© 2026 StudyHive - Student Resource Sharing Portal</footer><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="<?= BASE_URL ?>/assets/js/main.js"></script></body></html>
