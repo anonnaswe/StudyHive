@@ -1,0 +1,3 @@
+<?php require __DIR__ . '/../layouts/header.php'; ?>
+<div class="row justify-content-center"><div class="col-md-6"><div class="card shadow-sm border-0 rounded-4"><div class="card-body p-4"><h3 class="fw-bold">My Profile</h3><form method="post"><div class="mb-3"><label>Name</label><input class="form-control" name="name" value="<?= e(currentUser()['name']) ?>"></div><div class="mb-3"><label>Email</label><input class="form-control" type="email" name="email" value="<?= e(currentUser()['email']) ?>"></div><button class="btn btn-primary">Update Profile</button></form></div></div></div></div>
+<?php require __DIR__ . '/../layouts/footer.php'; ?>
